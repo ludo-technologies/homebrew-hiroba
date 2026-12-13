@@ -1,9 +1,9 @@
 cask "hiroba" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.0"
-  sha256 arm:   "b0b9306f1c0fc19b930fdf48494f9ad242f21855fbfc38cf917778d5cd7a5ceb",
-         intel: "adb85890123840a4d2375ff000ecb90961b70e735e473fafed95cde22f798d4e"
+  version "0.7.1"
+  sha256 arm:   "4be0bece1077c500626a46490957103e6edd41c8e61d0b2c7861372667a8ed44",
+         intel: "3d4fb720b01589d7a64eea4396dcc0ce87e24f273a0f823a4925f2af26512649"
 
   url "https://github.com/ludo-technologies/hiroba/releases/download/v#{version}/Hiroba_#{version}_#{arch}.dmg"
   name "Hiroba"
